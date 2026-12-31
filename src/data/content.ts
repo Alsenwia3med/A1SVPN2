@@ -1,6 +1,6 @@
 export const ASSETS = {
-  logo: '/assets/aistudio/image_a69945ed.png',
-  earthGlobe: '/assets/aistudio/image_8bb0a3ed.png',
+  logo: '/src/assets/brand/logo.png',
+  earthGlobe: '/src/assets/brand/earth-globe.jpg',
   heroMonolith: '/src/assets/images/hero_vpn_monolith_1798687213526.jpg',
   filmFiber: '/src/assets/images/film_global_fiber_1798687213821.jpg',
   filmStudio: '/src/assets/images/vpn_launch_global_shield_1798688157701.jpg',
