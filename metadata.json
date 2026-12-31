@@ -1,0 +1,6 @@
+{
+  "name": "A1S VPN — White-Label VPN Technology",
+  "description": "A1S VPN designs and builds fully white-label VPN mobile apps, secure server architecture patterns, and operational admin dashboards under your own brand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
